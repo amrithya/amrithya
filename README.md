@@ -33,5 +33,5 @@ Knowledge graphs and neural network explainability (especially post-hoc methods)
 
 ## 📫 How to reach me  
 📧 amrithyarao1999@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/amrithya)
-🌐 Website: amrithya.github.io
+🔗 [LinkedIn](https://www.linkedin.com/in/amrithya)  
+🌐 [Website](https://amrithya.github.io)
