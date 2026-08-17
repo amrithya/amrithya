@@ -2,7 +2,7 @@
 
 ## 🧑‍💻 Amrithya Balaji
 
-I’m an AI enthusiast specializing in machine learning and with experience in deep learning for bioinformatics. I am passionate about developing and working on interpretable models. I am currently exploring deep learning, protein localization, and explainable AI.
+I’m an AI enthusiast specializing in machine learning and with experience in deep learning for bioinformatics. I am passionate about developing and working on interpretable models. I am currently working on applying ML and deep learning for understanding electrical activity of the brain and organoids.
 
 ## 🎓 Education
 
