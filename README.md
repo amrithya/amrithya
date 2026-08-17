@@ -12,10 +12,11 @@ I’m an AI enthusiast specializing in machine learning and with experience in d
 
 ## 💼 Experience
 
-1. **2025.04 - 2025.08 | AI Research Intern | IBDM and LIS, Marseille, France** - Foundation Models, Explainable AI, Computational Biology
-2. **2024.11 - 2025.03 | Student Researcher | Bioinformatics Group, Albert-Ludwigs-Universität, Freiburg, Germany** - Bioinformatics, ML and deep learning, Protein Analysis
-3. **2024.04 - 2024.07 | ML Research Intern | Laboratoire Hubert Curien, Saint-Étienne, France** - Graph learning, Graph Signal Processing, Optimization 
-4. **2021.07 - 2023.07 | Programmer Analyst | Cognizant Technology Solutions, Chennai, India** - Fullstack, DevOps, Software Engineering
+1. **2026.05 - Present | Research Engineer | LIRMM and IRIM, Montpellier, France** - Bioinformatics, Machine learning, EEG and Organoid MEA recordings
+2. **2025.04 - 2025.08 | AI Research Intern | IBDM and LIS, Marseille, France** - Foundation Models, Explainable AI, Computational Biology
+3. **2024.11 - 2025.03 | Student Researcher | Bioinformatics Group, Albert-Ludwigs-Universität, Freiburg, Germany** - Bioinformatics, ML and deep learning, Protein Analysis
+4. **2024.04 - 2024.07 | ML Research Intern | Laboratoire Hubert Curien, Saint-Étienne, France** - Graph learning, Graph Signal Processing, Optimization 
+5. **2021.07 - 2023.07 | Programmer Analyst | Cognizant Technology Solutions, Chennai, India** - Fullstack, DevOps, Software Engineering
 
 ## 🛠 Tech Stack
 
@@ -23,7 +24,7 @@ I’m an AI enthusiast specializing in machine learning and with experience in d
 2. **Data Science & AI:** Data Collection, Processing, Analysis, Visualization, ML, AI, NLP (LLMs), Computer Vision  
 3. **Frameworks & Libraries:** PyTorch, OpenCV, scikit-learn, NumPy, Pandas, SciPy, Matplotlib  
 4. **Tools:** Git, MS Office, Maven, uDeploy, Apache Subversion, Docker, Blender, HPC  
-5. **Languages:** English (Fluent), French (Beginner), German (Beginner), Tamil (Native)  
+5. **Languages:** English (Fluent), French (Beginner), German (Beginner), Tamil (Native), Kannada (Native)  
 
 ## 🔬 I’m currently working on  
 Representation learning for protein localization and explainable AI (xAI)
